@@ -6,10 +6,11 @@ Notebook project exploring and modeling global anthropogenic sulfur (SO₂) emis
 - Plots of the long-term trend
 
 ## Description
-I. France emissions: plot of France's recent $SO_2$ emissions
-II. Emissions per biggest country contributors: plot of the world's 15 biggest $SO_2$ emittors
+1. France emissions: plot of France's recent $SO_2$ emissions
+2. Emissions per biggest country contributors: plot of the world's 15 biggest $SO_2$ emittors
     II.b. Exploration of data anomalies
-III. Cumulative SO2 Emissions per fuel production sector
+3. Cumulative SO2 Emissions per fuel production sector
+4. 
 
 
 ## Data
