@@ -11,7 +11,7 @@ Notebook project exploring and modeling global anthropogenic sulfur (SO₂) emis
     II.b. Exploration of data anomalies
 3. Cumulative SO2 Emissions per fuel production sector
 4. Prediction of SO2 emissions in the last decade, business as usual scenario: several predictors using different inputs, regression using StandardScaler, Ridge and GridSearchCV for $SO_2$ emissions prediction
-5. conversion into radiative forcing using Jordan et al., 2024
+5. V. Conversion into radiative forcing: $\Delta M_{SO_2}$ conversion into radiative forcing $RF$ using Jordan et al., 2024
 
 
 ## Data
