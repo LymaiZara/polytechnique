@@ -4,6 +4,7 @@ Notebook project exploring and modeling global anthropogenic sulfur (SO₂) emis
 - Data loading and cleaning of an emissions dataset
 - Global emission totals over time
 - Plots of the long-term trend
+- Regression of yearly $SO_2$ emissions using yearly $CO_2$ emissions as input
 
 ## Description
 1. France emissions: plot of France's recent $SO_2$ emissions
