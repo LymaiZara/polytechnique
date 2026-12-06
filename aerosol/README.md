@@ -9,10 +9,10 @@ Notebook project exploring and modeling global anthropogenic sulfur (SO₂) emis
 ## Description
 1. France emissions: plot of France's recent $SO_2$ emissions
 2. Emissions per biggest country contributors: plot of the world's 15 biggest $SO_2$ emittors
-    II.b. Exploration of data anomalies
-3. Cumulative SO2 Emissions per fuel production sector
-4. Prediction of SO2 emissions in the last decade, business as usual scenario: several predictors using different inputs, regression using StandardScaler, Ridge and GridSearchCV for $SO_2$ emissions prediction
-5. V. Conversion into radiative forcing: $\Delta M_{SO_2}$ conversion into radiative forcing $RF$ using Jordan et al., 2024
+(2.1. Exploration of data anomalies)
+3. Cumulative $SO_2$ Emissions per fuel production sector
+4. Prediction of $SO_2$ emissions in the last decade, business as usual scenario: several predictors using different inputs, regression using StandardScaler, Ridge and GridSearchCV for $SO_2$ emissions prediction
+5. Conversion into radiative forcing: $\Delta M_{SO_2}$ conversion into radiative forcing $RF$ using Jordan et al. 2024 radiative forcing efficiency parameter $k$.
 
 
 ## Data
