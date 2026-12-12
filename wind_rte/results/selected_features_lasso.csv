@@ -1,0 +1,11 @@
+variable,"Lasso, raw","Lasso, deseasonalized","MultiTaskLasso, raw","MultiTaskLasso, deseasonalized"
+height_500,12,5,4,1
+meridional_wind,14,7,9,2
+surface_density,1,2,0,0
+surface_downward_radiation,0,24,1,4
+surface_specific_humidity,8,8,3,1
+surface_temperature,0,2,0,1
+upper_meridional_wind,11,8,4,2
+upper_zonal_wind,18,10,8,3
+zonal_wind,24,8,11,6
+Total,88,74,40,20
