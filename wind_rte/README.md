@@ -30,4 +30,4 @@
 >- *selection_stability_lasso.csv*
 >- *wind_share_of_demand_2018.csv*
 
-**Authors**: Nouma Belka\¨ia, Dupont H\'el\`ene
+**Authors**: Nouma Belka$\¨i$a, Dupont H$\'e$l$\`e$ne
