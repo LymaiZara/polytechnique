@@ -1,5 +1,0 @@
-,mean per fit,kept in all 4 fits,kept at least once
-"Lasso, raw",89.0,9.0,222.0
-"Lasso, deseasonalized",74.0,4.0,200.0
-"MultiTaskLasso, raw",42.75,2.0,120.0
-"MultiTaskLasso, deseasonalized",18.5,1.0,56.0
