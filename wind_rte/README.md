@@ -30,4 +30,17 @@
 >- *selection_stability_lasso.csv*
 >- *wind_share_of_demand_2018.csv*
 
-**Authors**: Nouma Belka$\¨i$a, Dupont H$\'e$l$\`e$ne
+### 2. Data
+#### 2.1. Climate data
+
+>- **climate inputs:** geopotential_height_500, meridional_wind, surface_density, surface_downward_radiation, surface_specific_humidity, surface_temperature, upper_meridional_wind, upper_zonal_wind, zonal_wind
+>- **wind_speed:** $ wind_speed = \sqrt{zonal_wind^2 + meridional_wind^2}$.
+>- **data nature:** Climate variables from a global reanalysis with an hourly sampling from 2010 to 2019
+>- **data source:** [climate_france.zip](https://zenodo.org/records/24462241)
+
+#### 2.2. Energy data
+>- **data nature:** Observed monthly VRE capacity factors averaged over metropolitan France regions from 2014 to 2021
+>- **data source (demand, capacity_factor):** [energy_france.zip](https://zenodo.org/records/24462241)
+>- **data source (installed capacity):** [RTE-parc-regional-annuel-prod-eolien-solaire](https://odre.opendatasoft.com/explore/dataset/parc-regional-annuel-prod-eolien-solaire/information/?disjunctive.region&sort=annee)
+
+**Authors**: Nouma Belkaïa, Dupont Hélène
