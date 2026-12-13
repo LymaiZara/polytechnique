@@ -1,5 +1,7 @@
 ## Modeling project: prediction of wind capacity factor across French regions using 9 climate inputs
 
+**Goal:** build a predictive model of wind capacity factors across French regions, compare forecasts to local energy demand.
+
 ### 1. Content
 #### 1.1. `climate_inputs_version`
 
