@@ -46,3 +46,4 @@
 >- **data source (installed capacity):** [RTE-parc-regional-annuel-prod-eolien-solaire](https://odre.opendatasoft.com/explore/dataset/parc-regional-annuel-prod-eolien-solaire/information/?disjunctive.region&sort=annee)
 
 **Authors**: Nouma Belkaïa, Dupont Hélène
+**Credits**: original code was built by the authors in a single notebook; notebook break-up into 6 sub-notebooks was achieved by *Claude Anthropic*, as well as figures restructuring for a better rendering.
